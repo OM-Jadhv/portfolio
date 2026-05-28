@@ -1,16 +1,71 @@
-# React + Vite
+# Portfolio — Om Jadhav
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
+[![Motion](https://img.shields.io/badge/Motion-12-0055FF?logo=framer)](https://motion.dev)
+[![Zustand](https://img.shields.io/badge/Zustand-5-443E38)](https://zustand-demo.pmnd.rs)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
-Currently, two official plugins are available:
+Personal portfolio website built with React 19 and Vite 8. Features a clean, responsive design with light/dark theme support, scroll-triggered animations, and lazy-loaded sections.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Light/dark theme toggle (persisted to `localStorage`)
+- Lazy-loaded sections for fast initial load
+- Scroll-triggered entrance animations via Motion
+- Fully responsive layout
+- Contact buttons (GitHub, LinkedIn, Email, Phone)
+- Dynamic favicon switching based on theme
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+| Layer | Technology |
+|---|---|
+| **Framework** | React 19 |
+| **Build Tool** | Vite 8 |
+| **Styling** | Tailwind CSS v4 |
+| **Animation** | Motion 12 |
+| **State** | Zustand 5 |
+| **Icons** | HugeIcons, Developer Icons |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server with HMR |
+| `npm run build` | Production build to `dist/` |
+| `npm run preview` | Preview production build locally |
+| `npm run lint` | Lint all files with ESLint |
+
+## Project Structure
+
+```
+src/
+├── main.jsx          # React entry point
+├── App.jsx           # Root layout with all sections
+├── index.css         # Tailwind imports + theme variables
+├── animations/       # Shared motion variants
+├── assets/           # Static images
+├── components/       # Reusable UI components
+├── data/             # Experience & tech content
+├── sections/         # Page sections (Hero, About, Experience, Tech)
+└── store/            # Zustand theme store
+```
+
+## Deployment
+
+This is a fully static SPA — no environment variables or backend required. Build with `npm run build` and deploy the `dist/` directory to any static hosting provider (Netlify, Vercel, GitHub Pages, etc.).
+
+## License
+
+[MIT](LICENSE)
