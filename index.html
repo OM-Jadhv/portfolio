@@ -1,0 +1,60 @@
+<!doctype html>
+<html
+	lang="en"
+	class="scroll-smooth antialiased [text-rendering:optimizeLegibility]"
+>
+	<head>
+		<meta charset="UTF-8" />
+		<link
+			rel="icon"
+			type="image/png"
+			href="/favicon-light.png"
+			media="(prefers-color-scheme: light)"
+		/>
+		<link
+			rel="icon"
+			type="image/png"
+			href="/favicon-dark.png"
+			media="(prefers-color-scheme: dark)"
+		/>
+
+		<link rel="icon" type="image/png" href="/favicon-dark.png" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Om Jadhav</title>
+
+		<script>
+			(function () {
+				try {
+					var stored = localStorage.getItem("theme");
+					var theme =
+						stored === "light" || stored === "dark"
+							? stored
+							: "dark";
+
+					document.documentElement.setAttribute("data-theme", theme);
+
+					var favicon = document.querySelector(
+						'link[rel="icon"]:not([media])',
+					);
+
+					if (favicon) {
+						favicon.href =
+							theme === "light"
+								? "/favicon-light.png"
+								: "/favicon-dark.png";
+					}
+				} catch (e) {
+					document.documentElement.setAttribute("data-theme", "dark");
+				}
+			})();
+		</script>
+	</head>
+
+	<body
+		class="bg-(--bg) text-(--fg) min-h-dvh transition-colors duration-300 font-(--font-sans) text-(--text-base) leading-(--leading-normal)"
+	>
+		<div id="root"></div>
+		<script type="module" src="/src/main.jsx"></script>
+	</body>
+</html>

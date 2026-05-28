@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+	--font-sans: "Inter", "SF Pro Display", system-ui, sans-serif;
+	--font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+	--text-xs: 0.7rem;
+	--text-sm: 0.8rem;
+	--text-base: 0.925rem;
+	--text-lg: 1.05rem;
+	--text-xl: 1.2rem;
+	--text-2xl: 1.5rem;
+	--text-3xl: 2rem;
+	--text-4xl: 2.75rem;
+	--leading-tight: 1.25;
+	--leading-snug: 1.4;
+	--leading-normal: 1.65;
+	--radius-sm: 4px;
+	--radius-md: 7px;
+	--radius-lg: 12px;
+	--radius-full: 9999px;
+	--content-max: 720px;
+	--content-pad: 24px;
+	--hero-height: 480px;
+	--border-width: 1px;
+}
+
+/* ─── Light Theme ──────────────────────────────────────────────────────────── */
+:root,
+[data-theme="light"] {
+	--bg: #ffffff;
+	--bg-subtle: #f8f8f8;
+	--bg-muted: #f1f1f0;
+	--surface: #ffffff;
+	--surface-2: #f5f5f4;
+	--border: rgba(0, 0, 0, 0.1);
+	--border-strong: rgba(0, 0, 0, 0.18);
+	--fg: #0f0f0e;
+	--fg-2: #3a3a38;
+	--fg-muted: #6b6b68;
+	--fg-subtle: #9b9b97;
+	--accent: #0f0f0e;
+	--accent-hover: #3a3a38;
+	--tag-bg: rgba(0, 0, 0, 0.06);
+	--tag-fg: #3a3a38;
+	--tag-border: rgba(0, 0, 0, 0.1);
+	--pill-bg: #f1f1f0;
+	--pill-fg: #3a3a38;
+	--pill-border: rgba(0, 0, 0, 0.1);
+	--pill-hover-bg: #e5e5e2;
+	--link-fg: #0f0f0e;
+	--link-hover: #3a3a38;
+	--slant-color: rgba(0, 0, 0, 0.06);
+	--navbar-bg: rgba(255, 255, 255, 0.88);
+	--navbar-border: rgba(0, 0, 0, 0.1);
+}
+
+/* ─── Dark Theme ───────────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+	--bg: #0a0a09;
+	--bg-subtle: #111110;
+	--bg-muted: #1a1a18;
+	--surface: #131312;
+	--surface-2: #1c1c1a;
+	--border: rgba(255, 255, 255, 0.08);
+	--border-strong: rgba(255, 255, 255, 0.14);
+	--fg: #e8e8e3;
+	--fg-2: #c5c5be;
+	--fg-muted: #878780;
+	--fg-subtle: #55554f;
+	--accent: #e8e8e3;
+	--accent-hover: #c5c5be;
+	--tag-bg: rgba(255, 255, 255, 0.07);
+	--tag-fg: #c5c5be;
+	--tag-border: rgba(255, 255, 255, 0.1);
+	--pill-bg: rgba(255, 255, 255, 0.1);
+	--pill-fg: #c5c5be;
+	--pill-border: rgba(255, 255, 255, 0.09);
+	--pill-hover-bg: rgba(255, 255, 255, 0.11);
+	--link-fg: #e8e8e3;
+	--link-hover: #ffffff;
+	--slant-color: rgba(255, 255, 255, 0.05);
+	--navbar-bg: rgba(10, 10, 9, 0.88);
+	--navbar-border: rgba(255, 255, 255, 0.08);
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+	width: 6px;
+}
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+::-webkit-scrollbar-thumb {
+	background: var(--border-strong);
+	border-radius: 3px;
+}
